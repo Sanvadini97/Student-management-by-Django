@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<form method="post">{% csrf_token %}
+  <input name="username" placeholder="Username" required>
+  <input name="password" type="password" placeholder="Password" required>
+  <button type="submit">Login</button>
+  {% if error %}
+    <p style="color:red">{{ error }}</p>
+  {% endif %}
+</form>
+</html>
